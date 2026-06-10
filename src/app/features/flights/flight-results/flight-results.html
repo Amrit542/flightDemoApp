@@ -1,0 +1,59 @@
+<section class="results-header">
+    <div>
+        <p class="eyebrow">Available options</p>
+        <h1>
+            {{ (flights$ | async)?.length ?? 0 }}
+            {{ ((flights$ | async)?.length ?? 0) === 1 ? 'Flight' : 'Flights' }}
+            Found
+        </h1>
+    </div>
+
+    <a mat-stroked-button routerLink="/">
+        <mat-icon>tune</mat-icon>
+        Change search
+    </a>
+</section>
+
+<section class="results-list" aria-label="Flight results">
+    @for (flight of flights$ | async; track flight.id) {
+    <mat-card class="flight-card">
+        <mat-card-content>
+            <div class="route">
+                <div>
+                    <strong>{{ flight.departureTime }}</strong>
+                    <span>{{ flight.from }}</span>
+                </div>
+                <mat-icon>arrow_forward</mat-icon>
+                <div>
+                    <strong>{{ flight.arrivalTime }}</strong>
+                    <span>{{ flight.to }}</span>
+                </div>
+            </div>
+
+            <div class="flight-meta">
+                <h2>{{ flight.airline }}</h2>
+                <p>{{ flight.flightNumber }} • {{ flight.aircraft }} • {{ flight.duration }}</p>
+                <mat-chip-set>
+                    <mat-chip>{{ flight.stops === 0 ? 'Direct' : flight.stops + ' stop' }}</mat-chip>
+                    <mat-chip>{{ flight.seatsAvailable }} seats left</mat-chip>
+                </mat-chip-set>
+            </div>
+
+            <div class="fare">
+                <span>From</span>
+                <strong>{{ flight.price | currency: 'AUD' : 'symbol-narrow' : '1.0-0' }}</strong>
+                <a mat-flat-button color="primary" [routerLink]="['/flights', flight.id]">Select</a>
+            </div>
+        </mat-card-content>
+    </mat-card>
+    } @empty {
+    <mat-card class="empty-state">
+        <mat-card-content>
+            <mat-icon>travel_explore</mat-icon>
+            <h2>No flights match this search</h2>
+            <p>Try another city pair or clear the destination fields.</p>
+            <a mat-flat-button color="primary" routerLink="/">Search again</a>
+        </mat-card-content>
+    </mat-card>
+    }
+</section>

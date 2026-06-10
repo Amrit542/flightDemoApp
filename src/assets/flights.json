@@ -1,0 +1,72 @@
+[
+    {
+        "id": "1",
+        "airline": "Qantas",
+        "flightNumber": "QF421",
+        "from": "Sydney",
+        "to": "Melbourne",
+        "price": 180,
+        "duration": "1h 30m",
+        "departureTime": "08:00",
+        "arrivalTime": "09:30",
+        "aircraft": "Boeing 737-800",
+        "stops": 0,
+        "seatsAvailable": 8
+    },
+    {
+        "id": "2",
+        "airline": "Virgin Australia",
+        "flightNumber": "VA935",
+        "from": "Sydney",
+        "to": "Brisbane",
+        "price": 220,
+        "duration": "1h 45m",
+        "departureTime": "10:00",
+        "arrivalTime": "11:45",
+        "aircraft": "Boeing 737-800",
+        "stops": 0,
+        "seatsAvailable": 5
+    },
+    {
+        "id": "3",
+        "airline": "Jetstar",
+        "flightNumber": "JQ514",
+        "from": "Melbourne",
+        "to": "Sydney",
+        "price": 145,
+        "duration": "1h 25m",
+        "departureTime": "13:15",
+        "arrivalTime": "14:40",
+        "aircraft": "Airbus A320",
+        "stops": 0,
+        "seatsAvailable": 12
+    },
+    {
+        "id": "4",
+        "airline": "Qantas",
+        "flightNumber": "QF544",
+        "from": "Sydney",
+        "to": "Brisbane",
+        "price": 260,
+        "duration": "1h 35m",
+        "departureTime": "17:30",
+        "arrivalTime": "19:05",
+        "aircraft": "Airbus A321XLR",
+        "stops": 0,
+        "seatsAvailable": 3
+    },
+    {
+        "id": "5",
+        "airline": "Rex",
+        "flightNumber": "ZL351",
+        "from": "Melbourne",
+        "to": "Adelaide",
+        "price": 165,
+        "duration": "1h 20m",
+        "departureTime": "09:45",
+        "arrivalTime": "10:35",
+        "aircraft": "Boeing 737-800",
+        "stops": 0,
+        "seatsAvailable": 6
+    }
+]

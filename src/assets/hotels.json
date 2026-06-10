@@ -1,0 +1,42 @@
+[
+  {
+    "id": "h1",
+    "name": "Harbour View Suites",
+    "city": "Sydney",
+    "rating": 4.7,
+    "pricePerNight": 280,
+    "amenities": ["Breakfast", "Pool", "Airport shuttle"],
+    "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+    "roomsAvailable": 6
+  },
+  {
+    "id": "h2",
+    "name": "Laneway Central Hotel",
+    "city": "Melbourne",
+    "rating": 4.5,
+    "pricePerNight": 210,
+    "amenities": ["Gym", "Late checkout", "Free Wi-Fi"],
+    "imageUrl": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=900&q=80",
+    "roomsAvailable": 9
+  },
+  {
+    "id": "h3",
+    "name": "Riverfront Brisbane",
+    "city": "Brisbane",
+    "rating": 4.6,
+    "pricePerNight": 240,
+    "amenities": ["River view", "Breakfast", "Parking"],
+    "imageUrl": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=900&q=80",
+    "roomsAvailable": 4
+  },
+  {
+    "id": "h4",
+    "name": "Adelaide Garden Stay",
+    "city": "Adelaide",
+    "rating": 4.3,
+    "pricePerNight": 175,
+    "amenities": ["Garden", "Free Wi-Fi", "Kitchenette"],
+    "imageUrl": "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=900&q=80",
+    "roomsAvailable": 11
+  }
+]

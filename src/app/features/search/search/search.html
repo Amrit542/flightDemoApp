@@ -1,0 +1,60 @@
+<section class="search-layout">
+    <div class="hero-copy">
+        <h1 class="eyebrow">Australian Domestic Flights</h1>
+        <p class="hero-description">
+            Search and compare flights from top airlines to find the best deals for your next trip.
+        </p>
+    </div>
+
+    <mat-card class="search-card">
+        <mat-card-header>
+            <mat-card-title>Search flights</mat-card-title>
+        </mat-card-header>
+
+        <mat-card-content>
+            <form [formGroup]="form" (ngSubmit)="search()" class="search-form">
+                <mat-form-field appearance="outline">
+                    <mat-label>From</mat-label>
+                    <input matInput formControlName="from" placeholder="Enter departure city" required>
+                    <mat-icon matPrefix>flight_takeoff</mat-icon>
+                </mat-form-field>
+
+                <mat-form-field appearance="outline">
+                    <mat-label>To</mat-label>
+                    <input matInput formControlName="to" />
+                    <mat-icon matPrefix>flight_land</mat-icon>
+                </mat-form-field>
+
+
+                <mat-form-field appearance="outline">
+                    <mat-label>Departure</mat-label>
+                    <input matInput readonly formControlName="departureDate" [matDatepicker]="departurePicker" />
+                    <mat-datepicker-toggle matIconSuffix [for]="departurePicker"></mat-datepicker-toggle>
+                    <mat-datepicker #departurePicker></mat-datepicker>
+                </mat-form-field>
+
+                <mat-form-field appearance="outline">
+                    <mat-label>Return</mat-label>
+                    <input matInput readonly formControlName="returnDate" [matDatepicker]="returnPicker" />
+                    <mat-datepicker-toggle matIconSuffix [for]="returnPicker"></mat-datepicker-toggle>
+                    <mat-datepicker #returnPicker></mat-datepicker>
+                </mat-form-field>
+
+                <mat-form-field appearance="outline">
+                    <mat-label>Passengers</mat-label>
+                    <input matInput type="number" min="1" max="9" formControlName="passengers" />
+                </mat-form-field>
+
+                <button mat-flat-button color="primary" type="submit">
+                    <mat-icon>search</mat-icon>
+                    Search
+                </button>
+
+            </form>
+
+        </mat-card-content>
+
+    </mat-card>
+
+
+</section>

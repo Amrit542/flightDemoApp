@@ -1,0 +1,70 @@
+@if( flight(); as selectedFlight) {
+<section class="details-layout">
+    <a mat-button routerLink="/flights">
+        <mat-icon>arrow_back</mat-icon>
+        Back to flights
+    </a>
+
+    <mat-card class="details-card">
+        <mat-card-content>
+            <div>
+                <p class="eyebrow">Selected flight</p>
+                <h1>{{ selectedFlight.airline }} {{ selectedFlight.flightNumber }}</h1>
+                <p class="muted">{{ selectedFlight.aircraft }} • {{ selectedFlight.duration }}</p>
+            </div>
+
+            <div class="timeline">
+                <div>
+                    <strong>{{ selectedFlight.departureTime }}</strong>
+                    <span>{{ selectedFlight.from }}</span>
+                </div>
+                <mat-icon>flight</mat-icon>
+                <div>
+                    <strong>{{ selectedFlight.arrivalTime }}</strong>
+                    <span>{{ selectedFlight.to }}</span>
+                </div>
+            </div>
+
+            <div class="summary-grid">
+                <div>
+                    <span>Fare</span>
+                    <strong>{{ selectedFlight.price | currency: 'AUD' : 'symbol-narrow' : '1.0-0' }}</strong>
+                </div>
+                <div>
+                    <span>Stops</span>
+                    <strong>{{ selectedFlight.stops === 0 ? 'Direct' : selectedFlight.stops }}</strong>
+                </div>
+                <div>
+                    <span>Seats</span>
+                    <strong>{{ selectedFlight.seatsAvailable }}</strong>
+                </div>
+            </div>
+
+            @if (bookingMessage()) {
+            <p class="success-message">{{ bookingMessage() }}</p>
+            }
+
+            <button mat-flat-button color="primary" type="button" (click)="bookFlight(selectedFlight)">
+                <mat-icon>event_available</mat-icon>
+                Book flight
+            </button>
+
+
+        </mat-card-content>
+
+
+    </mat-card>
+
+
+
+</section>
+
+} @else {
+<mat-card class="empty-state">
+    <mat-card-content>
+        <mat-icon>error_outline</mat-icon>
+        <h1>Flight not found</h1>
+        <a mat-flat-button color="primary" routerLink="/flights">View flights</a>
+    </mat-card-content>
+</mat-card>
+}
